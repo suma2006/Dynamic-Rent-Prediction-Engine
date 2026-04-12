@@ -12,7 +12,6 @@ MODEL_PATH = BASE_DIR / "models" / "best_rf_model.pkl"
 ENCODER_PATH = BASE_DIR / "models" / "encoders.pkl"
 TRAIN_PATH = BASE_DIR / "Dataset" / "train.csv"
 
-
 # Page config
 st.set_page_config(page_title="House Rent Prediction", page_icon="🏠", layout="centered")
 st.title("🏠 House Rent Prediction Dashboard")
