@@ -1,0 +1,15 @@
+# Exclude large trained model (134MB — regenerate by running train.ipynb)
+models/best_rf_model.pkl
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+
+# Jupyter
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
